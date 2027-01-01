@@ -39,6 +39,15 @@ The engineering approach prioritizes:
 - Responsible AI integration.
 - Scalability and long-term extensibility.
 
+## Architecture Overview
+
+TwinNode is designed as a connected service ecosystem in which users interact through multiple access channels, while the core platform coordinates discovery, trust, matching, and service delivery.
+
+The conceptual architecture below illustrates the relationship between the platform's participants, access channels, core capabilities, AI assistance, and external integrations.
+
+![TwinNode System Architecture](assets/twinnode-architecture.svg)
+
+
 ## Current status
 
 **Pre-production MVP — active development.**
