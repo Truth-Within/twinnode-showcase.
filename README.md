@@ -69,6 +69,19 @@ This showcase describes the product direction and selected engineering work, not
 - Category: Technology / Service Marketplace / AI
 - Development: Independent product initiative
 
+## Explore the Project
+
+Interested in understanding TwinNode beyond the product overview? Explore the documentation below.
+
+| Documentation | Description |
+|---|---|
+| [Product Vision](docs/vision.md) | The problem, mission, and long-term direction. |
+| [Product Overview](docs/product-overview.md) | The platform's purpose, users, and capabilities. |
+| [Architecture Overview](docs/architecture-overview.md) | The conceptual system architecture. |
+| [Engineering Principles](docs/engineering-principles.md) | The principles guiding engineering decisions. |
+| [Development Status](docs/development-status.md) | Current progress and development priorities. |
+| [Product Visual Gallery](assets/screenshots/README.md) | Screenshots of selected product experiences. |
+
 ## Intellectual property
 
 This repository contains public-facing project information only. It does not contain TwinNode's proprietary implementation or development source code.
