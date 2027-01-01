@@ -1,0 +1,99 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101827"/>
+      <stop offset="100%" stop-color="#18283b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <style>
+      .heading { font: bold 30px sans-serif; fill: #f8fafc; }
+      .subtitle { font: 15px sans-serif; fill: #aabbd0; }
+      .section { font: bold 16px sans-serif; fill: #7dd3fc; letter-spacing: 1px; }
+      .label { font: bold 17px sans-serif; fill: #f8fafc; }
+      .small { font: 13px sans-serif; fill: #bdcce0; }
+      .box { fill: #1e3148; stroke: #45617e; stroke-width: 1.5; rx: 12; }
+      .core { fill: #203b59; stroke: #38bdf8; stroke-width: 2; rx: 14; }
+      .ai { fill: #302b54; stroke: #a78bfa; stroke-width: 2; rx: 14; }
+      .line { stroke: #60a5fa; stroke-width: 2; fill: none; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="850" fill="url(#bg)"/>
+
+  <text x="600" y="62" text-anchor="middle" class="heading">TwinNode</text>
+  <text x="600" y="91" text-anchor="middle" class="subtitle">High-Level Conceptual System Architecture</text>
+
+  <text x="600" y="145" text-anchor="middle" class="section">PEOPLE &amp; PARTICIPANTS</text>
+
+  <rect x="75" y="170" width="240" height="78" class="box"/>
+  <text x="195" y="202" text-anchor="middle" class="label">Customers</text>
+  <text x="195" y="226" text-anchor="middle" class="small">Discover and request services</text>
+
+  <rect x="350" y="170" width="240" height="78" class="box"/>
+  <text x="470" y="202" text-anchor="middle" class="label">Service Providers</text>
+  <text x="470" y="226" text-anchor="middle" class="small">Offer services and expertise</text>
+
+  <rect x="625" y="170" width="240" height="78" class="box"/>
+  <text x="745" y="202" text-anchor="middle" class="label">Businesses</text>
+  <text x="745" y="226" text-anchor="middle" class="small">Manage service operations</text>
+
+  <rect x="900" y="170" width="240" height="78" class="box"/>
+  <text x="1020" y="202" text-anchor="middle" class="label">Community Agents</text>
+  <text x="1020" y="226" text-anchor="middle" class="small">Support local participation</text>
+
+  <path d="M195 248 V285 M470 248 V285 M745 248 V285 M1020 248 V285" class="line"/>
+  <path d="M195 285 H1020" class="line"/>
+  <path d="M600 285 V325" class="line"/>
+
+  <text x="600" y="315" text-anchor="middle" class="section">ACCESS CHANNELS</text>
+
+  <rect x="205" y="335" width="230" height="65" class="box"/>
+  <text x="320" y="374" text-anchor="middle" class="label">Web Experience</text>
+
+  <rect x="485" y="335" width="230" height="65" class="box"/>
+  <text x="600" y="374" text-anchor="middle" class="label">USSD Access</text>
+
+  <rect x="765" y="335" width="230" height="65" class="box"/>
+  <text x="880" y="374" text-anchor="middle" class="label">SMS Access</text>
+
+  <path d="M320 400 V430 H600 V450 M600 400 V450 M880 400 V430 H600" class="line"/>
+
+  <rect x="105" y="450" width="990" height="190" class="core"/>
+  <text x="600" y="483" text-anchor="middle" class="section">TWINNODE SERVICE PLATFORM</text>
+
+  <rect x="135" y="505" width="210" height="55" class="box"/>
+  <text x="240" y="538" text-anchor="middle" class="label">Discovery</text>
+
+  <rect x="370" y="505" width="210" height="55" class="box"/>
+  <text x="475" y="538" text-anchor="middle" class="label">Trust &amp; Verification</text>
+
+  <rect x="605" y="505" width="210" height="55" class="box"/>
+  <text x="710" y="538" text-anchor="middle" class="label">Matching</text>
+
+  <rect x="840" y="505" width="225" height="55" class="box"/>
+  <text x="952" y="538" text-anchor="middle" class="label">Service Coordination</text>
+
+  <rect x="260" y="575" width="300" height="45" class="box"/>
+  <text x="410" y="603" text-anchor="middle" class="small">Ratings, Care &amp; Service Management</text>
+
+  <rect x="640" y="575" width="300" height="45" class="box"/>
+  <text x="790" y="603" text-anchor="middle" class="small">Business &amp; Platform Operations</text>
+
+  <path d="M600 640 V670" class="line"/>
+
+  <rect x="125" y="670" width="450" height="105" class="ai"/>
+  <text x="350" y="708" text-anchor="middle" class="label">Twin AI</text>
+  <text x="350" y="735" text-anchor="middle" class="small">Intelligent assistance and guided experiences</text>
+  <text x="350" y="755" text-anchor="middle" class="small">Designed to support human decision-making</text>
+
+  <rect x="625" y="670" width="450" height="105" class="box"/>
+  <text x="850" y="708" text-anchor="middle" class="label">External Integrations</text>
+  <text x="850" y="735" text-anchor="middle" class="small">Payments • Notifications • External services</text>
+  <text x="850" y="755" text-anchor="middle" class="small">Integration availability depends on deployment</text>
+
+  <text x="600" y="820" text-anchor="middle" class="subtitle">Conceptual overview — not an implementation or deployment specification.</text>
+</svg>
