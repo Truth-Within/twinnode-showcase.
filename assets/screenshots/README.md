@@ -1,29 +1,55 @@
-# TwinNode — Product Visuals
+# TwinNode — Product Visual Gallery
 
-This directory is reserved for selected visual materials showcasing the TwinNode product experience.
+A visual overview of the TwinNode service marketplace and its evolving product experience.
 
-The gallery will document the platform's interface direction, user journeys, and selected product experiences as development progresses.
+These screenshots showcase selected interfaces across the customer, provider, business, and AI-assisted service-request journeys.
 
-## Planned visual areas
+## 1. Marketplace Homepage
 
-- **Platform Overview:** Main landing page and general platform experience.
-- **Service Discovery:** Browsing and discovering available services.
-- **Provider Profiles:** Service provider information and trust indicators.
-- **Business Experience:** Tools for businesses and service providers.
-- **Accessibility:** Interface elements designed for different devices and connectivity conditions.
-- **Twin AI:** The intelligent assistance experience.
+The main marketplace experience, featuring service discovery, categories, popular requests, and featured providers.
 
-## Visual documentation principles
+![TwinNode Marketplace Homepage](01-marketplace-homepage.png)
 
-All screenshots published here should:
+## 2. Individual Provider Profile
 
-- Represent genuine product interfaces.
-- Avoid exposing personal or sensitive information.
-- Exclude credentials, tokens, and private operational data.
-- Clearly distinguish implemented features from conceptual designs or prototypes.
+A provider profile showing service information, verification status, availability, experience, pricing, and quote-request functionality.
 
-Visual materials will be added as suitable screenshots become available.
+![TwinNode Provider Profile](02-provider-profile.png)
+
+## 3. Business Profile
+
+An organizational profile demonstrating business information, verified services, and customer quotation requests.
+
+![TwinNode Business Profile](03-business-profile.png)
+
+## 4. Provider Portal
+
+The provider-facing dashboard, including job management, availability, earnings, reviews, services, and verification navigation.
+
+![TwinNode Provider Portal](04-provider-portal.png)
+
+## 5. Twin AI — Service Request Experience
+
+A conversational service-request journey demonstrating how users can describe their needs, confirm request details, and review relevant providers.
+
+The displayed build uses a rule-based assistant; it should not be interpreted as evidence of a live external AI model integration.
+
+![TwinNode Twin AI Request Experience](05-twin-ai-request-flow.png)
 
 ---
 
-*TwinNode — One network. Every skill. Every service. Everyone connected.*
+## About these screenshots
+
+These images represent selected development-stage product interfaces.
+
+- Records labelled **Demo data** are illustrative and do not represent real businesses or transactions.
+- Screenshots demonstrate interface design and selected application workflows.
+- They do not imply that all external integrations or production services are active.
+
+TwinNode remains under active development.
+
+---
+
+**TwinNode — One network. Every skill. Every service. Everyone connected.**
+
+A NodusWithin product initiative.
